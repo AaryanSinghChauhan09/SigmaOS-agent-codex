@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-codex-maintenance
-description: Maintain SigmaOS-agent-codex (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-codex (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-codex Maintenance & Parity Skill
