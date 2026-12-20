@@ -1,6 +1,6 @@
 # SigmaOS-agent-codex
 
-GitHub description is a placeholder; component scope remains unclassified.
+Codex CLI integration.
 
 ## Overview
 
