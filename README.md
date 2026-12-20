@@ -1,6 +1,6 @@
 # SigmaOS-agent-codex
 
-GitHub description is a placeholder; component scope remains unclassified.
+Codex CLI integration.
 
 - **Category:** Text Editors
 - **Engine:** text_editor
