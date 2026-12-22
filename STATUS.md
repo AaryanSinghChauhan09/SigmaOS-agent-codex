@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Codex CLI integration.
+- **Description:** Scaffold stub — consolidated into SigmaOS-herdr
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agent-codex` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
